@@ -49,7 +49,7 @@ The system also proposes an AI-assisted matching mechanism that analyses item de
 
 The proposed workflow connects lost-item and found-item reports through a common matching process.
 
-![Project Workflow](Project_Workflow.png)
+![Project Workflow](Images/Project_Workflow.png)
 
 ## 6. AI-Assisted Matching
 
@@ -61,7 +61,7 @@ The proposed matching mechanism combines:
 
 The system combines these signals to rank potentially related lost and found reports.
 
-![AI Matching Workflow](AI_Matching_Workflow.png)
+![AI Matching Workflow](Images/AI_Matching_Workflow.png)
 
 AI-generated suggestions do not establish ownership. A Security Officer must verify the claim before the item is handed over.
 
@@ -117,21 +117,20 @@ The project planning includes:
 
 ### Work Breakdown Structure
 
-![WBS Diagram](WBS_Diagram.png)
+![WBS Diagram](Images/WBS_Diagram.png)
 
 ### Gantt Chart
 
-![Gantt Chart](Gantt_Chart.png)
+![Gantt Chart](Images/Gantt_Chart.png)
 
 ### Network Diagram
 
-![Network Diagram](Network_Diagram.png)
+![Network Diagram](Images/Network_Diagram.png)
 
 ## 10. Project Documentation
 
-- [Project Report (PDF)](Campus_Lost_and_Found_Project_Report.pdf)
-- [Weighted Decision Matrix (Excel)](Campus_Lost_and_Found_Decision_Matrix.xlsx)
-
+- [Project Report (PDF)](Documents/Campus_Lost_and_Found_Project_Report.pdf)
+- [Weighted Decision Matrix (Excel)](Project_Documentation/Campus_Lost_and_Found_Decision_Matrix.xlsx)
 ## 11. Project Scope Boundaries
 
 The initial project scope includes authentication, reporting, search, AI-assisted matching, claims, verification, notifications and administration.
